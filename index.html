@@ -337,6 +337,46 @@ footer b{color:var(--navy2)}
 .bbtn.cart-main svg{stroke:var(--navy2)}
 @media(min-width:901px){.bottombar{left:50%;right:auto;transform:translateX(-50%);width:min(760px,96vw);bottom:14px;border-radius:24px;border:1px solid var(--line)}body{padding-bottom:150px}.fab{bottom:150px}}
 
+
+/* ===== MOBILE-ONLY LOCK: no desktop variant (Zaib 25 Dec 2026) ===== */
+html{background:#e9eaf2}
+body{max-width:480px;margin:0 auto;background:#fff;box-shadow:0 0 60px rgba(18,13,71,.22);overflow-x:hidden;padding-bottom:0}
+.demo,.create,header,.hero,.strip,section,footer{max-width:480px;margin-left:auto;margin-right:auto}
+.hwrap,.hero-in,section{max-width:480px}
+.hwrap{padding:10px 14px}
+nav a{display:none}
+nav.open{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 16px 18px;gap:2px;box-shadow:0 24px 44px rgba(18,13,71,.16)}
+nav.open a{display:block;padding:14px;color:var(--navy2);min-height:48px}
+.burger{display:grid;width:48px;height:48px}
+.cartbtn{width:48px;height:48px}
+.ordernow{display:none}
+.hero-in{grid-template-columns:1fr;padding:34px 18px 44px;gap:28px}
+.hero h1{font-size:42px}
+.hero p{font-size:15px}
+.hero-img{max-width:350px;margin:auto;width:100%}
+section{padding:42px 16px 8px}
+h2{font-size:30px}
+.grid{grid-template-columns:repeat(2,1fr);gap:13px}
+.card .ph{height:128px}
+.card p{display:none}
+.deal-grid{grid-template-columns:1fr}
+.svc-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.gal{grid-template-columns:repeat(2,1fr);gap:12px}
+.gal img,.gal video{height:150px}
+.about,.loc,.rest-intro{grid-template-columns:1fr}
+.feats{grid-template-columns:1fr 1fr}
+.cats{justify-content:flex-start}
+.bottombar{left:50%;right:auto;transform:translateX(-50%);width:min(480px,100vw);bottom:0;border-radius:0}
+.bnav{max-width:480px}
+.bbtn{min-height:52px}
+.fab{right:max(14px,calc(50vw - 226px));bottom:132px;min-height:52px}
+.drawer{width:min(480px,100vw);right:max(0px,calc(50vw - 240px))}
+.sheet{width:min(480px,100vw);border-radius:28px 28px 0 0}
+.modal{place-items:end center}
+.toast{max-width:min(440px,92vw)}
+button,a.btn,.bcat,.bbtn{-webkit-tap-highlight-color:transparent}
+.addbtn,.place,.locbtn{min-height:48px}
+input,textarea,select{font-size:16px}
 </style></head>
 <body>
 <div class="demo">Demo Website</div>
