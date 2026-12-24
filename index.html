@@ -339,7 +339,7 @@ footer b{color:var(--navy2)}
 
 
 /* ===== MOBILE-ONLY LOCK: no desktop variant (Zaib 25 Dec 2026) ===== */
-html{background:#e9eaf2}
+html{background:#e9eaf2;overflow-x:hidden}
 body{max-width:480px;margin:0 auto;background:#fff;box-shadow:0 0 60px rgba(18,13,71,.22);overflow-x:hidden;padding-bottom:0}
 .demo,.create,header,.hero,.strip,section,footer{max-width:480px;margin-left:auto;margin-right:auto}
 .hwrap,.hero-in,section{max-width:480px}
@@ -370,7 +370,9 @@ h2{font-size:30px}
 .bnav{max-width:480px}
 .bbtn{min-height:52px}
 .fab{right:max(14px,calc(50vw - 226px));bottom:132px;min-height:52px}
-.drawer{width:min(480px,100vw);right:max(0px,calc(50vw - 240px))}
+.drawer{width:min(480px,100vw);left:max(0px,calc(50vw - 240px));right:auto;visibility:hidden;transition:transform .32s cubic-bezier(.2,.8,.25,1),visibility 0s linear .32s}
+.drawer.on{visibility:visible;transition:transform .32s cubic-bezier(.2,.8,.25,1),visibility 0s}
+#ordersDrawer{width:min(480px,100vw);left:max(0px,calc(50vw - 240px));right:auto}
 .sheet{width:min(480px,100vw);border-radius:28px 28px 0 0}
 .modal{place-items:end center}
 .toast{max-width:min(440px,92vw)}
